@@ -1,3 +1,4 @@
+
 #define AppName "NEXUS Messenger"
 #define AppVersion "1.0.0"
 #define AppPublisher "NEXUS Project"
@@ -8,7 +9,7 @@ AppId={{B8E72B42-8D31-4C4A-9C2A-4E7E4D0F1A91}
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppPublisher={#AppPublisher}
-DefaultDirName={autopf}\NEXUS Messenger
+DefaultDirName={localappdata}\Programs\NEXUS Messenger
 DefaultGroupName={#AppName}
 DisableProgramGroupPage=yes
 LicenseFile=..\LICENSE.txt
@@ -39,3 +40,4 @@ Name: "{autodesktop}\NEXUS Messenger"; Filename: "{app}\{#AppExeName}"; Tasks: d
 
 [Run]
 Filename: "{app}\{#AppExeName}"; Description: "Запустить NEXUS Messenger"; Flags: postinstall nowait skipifsilent
+
